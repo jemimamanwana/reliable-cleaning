@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0d9488">
+    <meta name="description" content="Our cleaning services and pricing - Reliable Cleaning Services Gaborone">
+    <title>Our Services | Reliable Cleaning</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🧹</div>
+                <div class="logo-text">
+                    Reliable
+                    <span>Cleaning Services</span>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="profile.html" class="header-btn">👤</a>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- Page Header -->
+            <section class="page-header">
+                <h1>Our Services</h1>
+                <p>Professional cleaning solutions for every need</p>
+            </section>
+
+            <!-- Services List -->
+            <div class="services-page-grid">
+                <!-- Home Cleaning -->
+                <a href="book.html?service=home" class="service-full-card">
+                    <div class="service-full-icon">🏠</div>
+                    <div class="service-full-content">
+                        <h3>Home Cleaning</h3>
+                        <p>Complete residential cleaning including dusting, vacuuming, mopping, kitchen and bathroom sanitization.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P350</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Office Cleaning -->
+                <a href="book.html?service=office" class="service-full-card">
+                    <div class="service-full-icon">🏢</div>
+                    <div class="service-full-content">
+                        <h3>Office Cleaning</h3>
+                        <p>Professional workspace cleaning for offices, shops, and commercial spaces. Flexible scheduling available.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P500</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Deep Cleaning -->
+                <a href="book.html?service=deep" class="service-full-card">
+                    <div class="service-full-icon">✨</div>
+                    <div class="service-full-content">
+                        <h3>Deep Cleaning</h3>
+                        <p>Intensive top-to-bottom cleaning including inside appliances, cabinets, baseboards, and hard-to-reach areas.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P600</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Move In/Out -->
+                <a href="book.html?service=moveinout" class="service-full-card">
+                    <div class="service-full-icon">📦</div>
+                    <div class="service-full-content">
+                        <h3>Move In/Out Cleaning</h3>
+                        <p>Complete property preparation for moving. Includes all rooms, appliances, and final inspection walkthrough.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P800</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Carpet Cleaning -->
+                <a href="book.html?service=carpet" class="service-full-card">
+                    <div class="service-full-icon">🧹</div>
+                    <div class="service-full-content">
+                        <h3>Carpet Cleaning</h3>
+                        <p>Professional carpet and upholstery cleaning with stain treatment, deep steam cleaning, and deodorizing.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P400</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Window Cleaning -->
+                <a href="book.html?service=window" class="service-full-card">
+                    <div class="service-full-icon">🪟</div>
+                    <div class="service-full-content">
+                        <h3>Window Cleaning</h3>
+                        <p>Crystal clear windows inside and out. Includes frames, sills, tracks, and screen dusting.</p>
+                        <div class="service-full-footer">
+                            <span class="service-full-price">From P250</span>
+                            <span class="service-book-btn">Book →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Featured Package -->
+            <section class="featured" style="margin: 20px;">
+                <div class="featured-label">⭐ Best Value</div>
+                <h3>Weekly Cleaning Package</h3>
+                <p>Save 20% with our weekly subscription. 4 cleanings per month with the same trusted team. Priority booking and free deep clean every 3 months.</p>
+                <div class="featured-price">
+                    <span class="amount">P1,200</span>
+                    <span class="period">/month</span>
+                </div>
+                <a href="book.html?service=weekly" class="featured-btn">
+                    Subscribe Now →
+                </a>
+            </section>
+
+            <!-- Custom Quote -->
+            <section class="section" style="text-align: center; background: var(--gray-50);">
+                <h2 class="section-title" style="margin-bottom: 12px;">Need Something Custom?</h2>
+                <p style="color: var(--gray-500); margin-bottom: 20px;">Contact us for a personalized quote tailored to your specific needs.</p>
+                <div style="display: flex; gap: 12px; justify-content: center;">
+                    <a href="tel:+26777184389" class="btn btn-primary" style="width: auto; padding: 14px 24px;">📞 Call Us</a>
+                    <a href="https://wa.me/26777184389" class="btn btn-secondary" style="width: auto; padding: 14px 24px;">💬 WhatsApp</a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <span class="icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="services.html" class="nav-item active">
+                <span class="icon">✨</span>
+                <span>Services</span>
+            </a>
+            <a href="book.html" class="nav-item">
+                <span class="icon">📅</span>
+                <span>Book</span>
+            </a>
+            <a href="profile.html" class="nav-item">
+                <span class="icon">👤</span>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

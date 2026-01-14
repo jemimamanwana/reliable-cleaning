@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0d9488">
+    <meta name="description" content="Book a cleaning service - Reliable Cleaning Services Gaborone">
+    <title>Book Cleaning | Reliable Cleaning</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🧹</div>
+                <div class="logo-text">
+                    Reliable
+                    <span>Cleaning Services</span>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="profile.html" class="header-btn">👤</a>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- Booking Form Section -->
+            <section class="booking-section">
+                <h1 class="booking-section-title">Book a Cleaning</h1>
+                <p class="booking-section-subtitle">Fill in the details below and we'll confirm your booking shortly.</p>
+
+                <form id="bookingForm" class="booking-form">
+                    <div class="booking-form-header">
+                        <div class="booking-form-icon">📅</div>
+                        <div class="booking-form-title">
+                            <h3>Service Details</h3>
+                            <p>Choose your service and preferred time</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Selection -->
+                    <div class="form-group">
+                        <label class="form-label">Service Type</label>
+                        <select id="serviceSelect" name="service" class="form-input" required>
+                            <option value="">Select a service</option>
+                            <option value="home">🏠 Home Cleaning - From P350</option>
+                            <option value="office">🏢 Office Cleaning - From P500</option>
+                            <option value="deep">✨ Deep Cleaning - From P600</option>
+                            <option value="moveinout">📦 Move In/Out - From P800</option>
+                            <option value="carpet">🧹 Carpet Cleaning - From P400</option>
+                            <option value="window">🪟 Window Cleaning - From P250</option>
+                            <option value="weekly">⭐ Weekly Package - P1,200/month</option>
+                        </select>
+                    </div>
+
+                    <!-- Date and Time -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Preferred Date</label>
+                            <input type="date" id="bookingDate" name="date" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Preferred Time</label>
+                            <select id="bookingTime" name="time" class="form-input" required>
+                                <option value="">Select time</option>
+                                <option value="08:00">8:00 AM</option>
+                                <option value="09:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="booking-form-header" style="margin-top: 24px;">
+                        <div class="booking-form-icon">👤</div>
+                        <div class="booking-form-title">
+                            <h3>Your Details</h3>
+                            <p>How can we reach you?</p>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" id="bookingName" name="name" class="form-input" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" id="bookingPhone" name="phone" class="form-input" placeholder="+267 7X XXX XXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email (Optional)</label>
+                        <input type="email" id="bookingEmail" name="email" class="form-input" placeholder="your@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Address / Location</label>
+                        <textarea id="bookingAddress" name="address" class="form-input" rows="2" placeholder="Enter your full address including area/neighbourhood" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Special Instructions (Optional)</label>
+                        <textarea id="bookingNotes" name="notes" class="form-input" rows="3" placeholder="Any specific requirements, access instructions, or areas of focus..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="bookingSubmitBtn" class="btn btn-primary">
+                        <span>Confirm Booking</span>
+                    </button>
+                </form>
+
+                <p style="text-align: center; margin-top: 20px; color: var(--gray-500); font-size: 14px;">
+                    💡 We'll contact you within 1 hour to confirm your appointment.
+                </p>
+            </section>
+
+            <!-- Quick Contact -->
+            <section class="section" style="background: var(--gray-50); text-align: center;">
+                <h3 class="section-title" style="font-size: 20px; margin-bottom: 8px;">Prefer to Book by Phone?</h3>
+                <p style="color: var(--gray-500); margin-bottom: 16px; font-size: 14px;">Call or WhatsApp us directly:</p>
+                <div style="display: flex; gap: 12px; justify-content: center;">
+                    <a href="tel:+26777184389" class="btn btn-primary" style="width: auto; padding: 14px 24px;">📞 Call Now</a>
+                    <a href="https://wa.me/26777184389" target="_blank" class="btn" style="width: auto; padding: 14px 24px; background: #25D366; color: white;">💬 WhatsApp</a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <span class="icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="services.html" class="nav-item">
+                <span class="icon">✨</span>
+                <span>Services</span>
+            </a>
+            <a href="book.html" class="nav-item active">
+                <span class="icon">📅</span>
+                <span>Book</span>
+            </a>
+            <a href="profile.html" class="nav-item">
+                <span class="icon">👤</span>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
